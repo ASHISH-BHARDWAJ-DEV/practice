@@ -1,0 +1,20 @@
+{
+  "name": "practice",
+  "version": "1.0.0",
+  "description": "practice kr rha hoon ",
+  "main": "index.js",
+  "scripts": {
+    "test": "node ashish",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "ashish"
+  ],
+  "author": "ashish",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
