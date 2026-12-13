@@ -12,9 +12,5 @@
     "ashish"
   ],
   "author": "ashish",
-  "license": "ISC",
-  "dependencies": {
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0"
-  }
+  "license": "ISC"
 }

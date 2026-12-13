@@ -9,7 +9,7 @@ app.get('/' , (req , res) => {
     res.send("bc chaalu hai")
 });
 app.get('/insta' , (req , res) => {
-    res.send(<h1>bhai chl rha hai</h1>)
+    res.send("<h1>bhai chl rha hai</h1>")
 });
 app.get('/login' ,(req , res) =>{
     res.json({
